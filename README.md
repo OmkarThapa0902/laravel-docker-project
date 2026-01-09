@@ -50,4 +50,4 @@ docker-compose exec app php artisan tinker
 - `Dockerfile` - Laravel container setup
 - `.env` - Environment settings
 
-That's it! Simple Laravel with Docker setup.
+
